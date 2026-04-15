@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Nirbhaya+</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: 
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+    url('understanding-the-online-safety-and-privacy-challenges-faced-by-south-asian-women.BTBibnrd_ywdxC.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(10px);
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* MAIN CONTAINER */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    flex-wrap: wrap;
+}
+
+/* LEFT SIDE IMAGE */
+.image-box img {
+    width: 350px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(255,0,150,0.5);
+}
+
+/* FORM */
+.form-box {
+    background: rgba(255,255,255,0.1);
+    padding: 30px;
+    margin: 20px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    width: 300px;
+}
+
+.form-box h2 {
+    text-align: center;
+}
+
+.form-box input,
+.form-box textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+.form-box button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 20px;
+    border: none;
+    background: #ff4d6d;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.form-box button:hover {
+    background: #ff00cc;
+}
+
+/* CONTACT INFO */
+.info {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.info p {
+    margin: 5px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div><b>Nirbhaya+</b></div>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+    </div>
+</div>
+
+<!-- MAIN -->
+<div class="container">
+
+    <!-- IMAGE -->
+    <div class="image-box">
+        <img src="9358bb240116857.Y3JvcCwxNjAwLDEyNTEsMCw5NQ.jpg">
+    </div>
+
+    <!-- FORM -->
+    <div class="form-box">
+        <h2>Contact Us 💬</h2>
+
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea placeholder="Your Message"></textarea>
+
+        <button onclick="sendMessage()">Send Message</button>
+
+        <div class="info">
+            <p>📞 Helpline: 1091</p>
+            <p>📧 support@nirbhaya.com</p>
+        </div>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    Created by visionary vibes  💜
+</footer>
+<script>
+function sendMessage() {
+    alert("🚨 Help request sent! Stay safe, we are with you.");
+}
+</script>
+</body>
+</html>

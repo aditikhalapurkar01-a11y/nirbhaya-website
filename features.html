@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Features - Nirbhaya+</title>
+
+
+<style>
+    body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: 
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)),
+    url('360_F_1522047969_zPaumy8HStyG9VvGS29yXMbJeHearpyf.jpg'); 
+    
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+    
+}
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+    flex-wrap: wrap;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    
+}
+.women-text {
+    font-size: 80px;
+    font-weight: bold;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #ff4d6d, #ff00cc, #3333ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: glow 2s infinite alternate;
+    letter-spacing: 10px;
+    text-align: center;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px #ff4d6d, 0 0 20px #ff00cc;
+    }
+    to {
+        text-shadow: 0 0 20px #ff00cc, 0 0 40px #3333ff;
+    }
+}
+
+/* FEATURES GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 40px;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-15px) scale(1.05);
+    box-shadow: 0 0 25px #ff4d6d;
+}
+
+.icon {
+    font-size: 2.5rem;
+}
+
+/* BACK BUTTON */
+.back {
+    text-align: center;
+    margin: 30px;
+}
+.back a {
+    padding: 10px 20px;
+    background: #ff4d6d;
+    color: white;
+    border-radius: 20px;
+    text-decoration: none;
+}
+#particles-js {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    top: 0;
+    left: 0;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div><b>Nirbhaya+</b></div>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</div>
+
+<!-- HERO WITH ANIMATION -->
+<div class="hero">
+    <div>
+        <h1>Empowering Women Safety</h1>
+        <p>Smart protection with modern technology</p>
+    </div>
+
+    
+</div>
+
+<!-- FEATURES -->
+<div class="grid">
+    <div id="trackingBox" style="
+display:none;
+text-align:center;
+margin-top:30px;
+">
+
+    <h2>📍 Live Tracking</h2>
+
+    <p id="trackStatus">Tracking your location...</p>
+
+    <!-- Fake Map -->
+   
+</div>
+
+    <div class="grid">
+
+    <div class="card" onclick="aiFeature()">
+        <div class="icon">🚨</div>
+        <h3>AI Detection</h3>
+        <p>Detects danger instantly</p>
+    </div>
+
+    <div class="card" onclick="offlineFeature()">
+        <div class="icon">📡</div>
+        <h3>Offline Alerts</h3>
+        <p>Works without internet</p>
+    </div>
+
+    <div class="card" onclick="routeFeature()">
+        <div class="icon">🗺️</div>
+        <h3>Safe Routes</h3>
+        <p>Find safest paths</p>
+    </div>
+
+    <div class="card" onclick="communityFeature()">
+        <div class="icon">👥</div>
+        <h3>Community Help</h3>
+        <p>Nearby support system</p>
+    </div>
+
+    <div class="card" onclick="recordFeature()">
+        <div class="icon">🎥</div>
+        <h3>Recording</h3>
+        <p>Auto evidence capture</p>
+    </div>
+
+    <div class="card" onclick="emergencyFeature()">
+        <div class="icon">📞</div>
+        <h3>Emergency</h3>
+        <p>Quick help access</p>
+    </div>
+
+</div>
+</div> <!-- grid end -->
+
+<div id="trackingBox" style="
+display:none;
+text-align:center;
+margin-top:30px;
+">
+
+    <h2>📍 Live Tracking</h2>
+    <p id="trackStatus">Tracking your location...</p>
+
+    <div style="
+    width:300px;
+    height:200px;
+    margin:auto;
+    border-radius:15px;
+    background:linear-gradient(135deg, #ff00cc, #3333ff);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:18px;
+    animation:pulse 1.5s infinite;
+    ">
+    📍 Live Tracking...
+    </div>
+
+</div>
+
+<!-- BACK -->
+<div class="back">
+    <a href="index.html">⬅ Back to Home</a>
+</div>
+<!-- PARTICLES BACKGROUND -->
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+<div id="particles-js"></div>
+
+<script>
+particlesJS("particles-js", {
+  "particles": {
+    "number": { "value": 80 },
+    "color": { "value": "#ff4d6d" },
+    "shape": { "type": "circle" },
+    "opacity": { "value": 0.5 },
+    "size": { "value": 3 },
+    "line_linked": {
+      "enable": true,
+      "distance": 150,
+      "color": "#ff4d6d",
+      "opacity": 0.4,
+      "width": 1
+    },
+    "move": {
+      "enable": true,
+      "speed": 3
+    }
+  }
+});
+</script>
+<script>
+function aiFeature() {
+    alert("🤖 AI is analyzing surroundings...\n⚠️ Risk detected nearby!");
+}
+
+function offlineFeature() {
+    alert("📡 No Internet!\n🚨 Alert sent via SMS to emergency contacts.");
+}
+
+function routeFeature() {
+    alert("🗺️ Finding safest route...\n✅ Safe path generated!");
+}
+
+function communityFeature() {
+    alert("👭 Connecting to nearby trusted community members...");
+}
+
+function evidenceFeature() {
+    alert("🎥 Recording started...\n📁 Evidence saved securely!");
+}
+
+function contactFeature() {
+    alert("📞 Calling emergency contact...\n🚨 Help is on the way!");
+}
+</script>
+<script>
+function routeFeature() {
+    let box = document.getElementById("trackingBox");
+    let status = document.getElementById("trackStatus");
+
+    box.style.display = "block";
+
+    status.innerHTML = "📡 Connecting to GPS...";
+
+    setTimeout(() => {
+        status.innerHTML = "📍 Location found!";
+    }, 2000);
+
+    setTimeout(() => {
+        status.innerHTML = "🟢 You are moving safely...";
+    }, 4000);
+}
+</script>
+</body>
+</html>
